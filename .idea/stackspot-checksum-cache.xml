@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="StackSpotChecksumCache">
+    <option name="checksumCache">
+      <map>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/ARQUITETURA.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="6b677b37dcdcb0493bd686f867a83b9133a1c0803919263c6a94ee63a4409f62" />
+              <option name="fileSize" value="18189" />
+              <option name="lastModified" value="1771254236754" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/CHECKLIST.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="d821f78370c45b9f62c1926f132cb5421522774e8abfc0e3e7dd82759ce9fc67" />
+              <option name="fileSize" value="9164" />
+              <option name="lastModified" value="1771249528104" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/CORRECAO_CONTROLLER_DUPLICADO.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="170fb9dbc46d9fdebd95325e53f1f41516bc0f4536dee1dabe7fb3be0e059896" />
+              <option name="fileSize" value="3371" />
+              <option name="lastModified" value="1771251651104" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/EXEMPLOS.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="ef68a9f84cff17b0c2ef031f20dc48d9f193cee7441fe18d98054d2a41293e5f" />
+              <option name="fileSize" value="13124" />
+              <option name="lastModified" value="1771254236734" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/GUIA_DE_TESTES.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="c4875149c0fdc29759049a065acc5a9c7101e58f8cde0d00f660a1eb7ef30828" />
+              <option name="fileSize" value="765" />
+              <option name="lastModified" value="1771334685127" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/INDEX.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="9f2f8258fc1c99c894858142b8c8c2acbafe61ad5a87022831d21f4aa165188c" />
+              <option name="fileSize" value="6655" />
+              <option name="lastModified" value="1771334879009" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/INDICE_COMPLETO_DOCUMENTACAO.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="2848e6ffa044bdd194b62454a737792bcd5014bbe13cf3f26ec2697ff9743faf" />
+              <option name="fileSize" value="7204" />
+              <option name="lastModified" value="1771254534497" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/INSTALL.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="c8b47e64c9cf10df36c6604c0d37c4b3d1f8d4b07e73b667424ab7b078468ccc" />
+              <option name="fileSize" value="582" />
+              <option name="lastModified" value="1771334685116" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/MELHORIAS_IMPLEMENTADAS.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="b5b1a6559c10809b3514b1094a51fed0455c919086261e663a7b3585053b27e1" />
+              <option name="fileSize" value="8152" />
+              <option name="lastModified" value="1771251245866" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/QUICK_START.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="24462bcf777c552c37fea634d4fed92d6e8f66a2818bfa44ed744372450392e5" />
+              <option name="fileSize" value="3589" />
+              <option name="lastModified" value="1771334685106" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/README.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="9137315882105a62e1f69462a612a4bfe0050a680e5a33bb4acc69c08c3992fc" />
+              <option name="fileSize" value="1587" />
+              <option name="lastModified" value="1771334685177" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/START.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="11e82eed5471229491c744e767e7d6b1baf37512c33ab77025cd06c5212c7e4e" />
+              <option name="fileSize" value="5477" />
+              <option name="lastModified" value="1771334879026" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/SUMARIO.md">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="92d9428038e5911bf14ab651f712f4ec01254c6c9c985a4e4262d0f83d76b290" />
+              <option name="fileSize" value="12483" />
+              <option name="lastModified" value="1771337988246" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/pom.xml">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="419743a4393da42709999676624ce0e53e60d700f8ae6693bc54f291828f45dc" />
+              <option name="fileSize" value="5804" />
+              <option name="lastModified" value="1771252409706" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/Application.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="9da31bcbd2b939545b3a14ef8e157ab7457060b766c818cb7923f12606380e74" />
+              <option name="fileSize" value="350" />
+              <option name="lastModified" value="1771252489337" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/application/exception/ApplicationException.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="49432be35826c082e2ba8c9084a0809eba5188471ab0c9dfc11d8fe9de86b631" />
+              <option name="fileSize" value="267" />
+              <option name="lastModified" value="1771249329743" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/application/exception/BusinessException.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="e66a0babd44e5a30ec4df5c049cffc9cdf60ea963bb4e4ea6e26cd4593f7316f" />
+              <option name="fileSize" value="267" />
+              <option name="lastModified" value="1771249329774" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/application/usecase/CompareProductsUseCase.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="5bfe08d252ced304eae3327d0ee1159fa65c8f036d85e43308a95adbf9bd565d" />
+              <option name="fileSize" value="2534" />
+              <option name="lastModified" value="1771254534507" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/domain/exception/DomainException.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="297a8003ecb72aaa4406339eea817bdf30f3c7adc51afc8ada84a72247d8c9cf" />
+              <option name="fileSize" value="253" />
+              <option name="lastModified" value="1771249329805" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/domain/exception/ProductNotFoundException.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="df4076c4ec4e116e90b3ad9ef1ece2c4cbb8f05f9ccfcc5569eed941de0feb9c" />
+              <option name="fileSize" value="281" />
+              <option name="lastModified" value="1771249329593" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/domain/model/Product.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="bdb57708d14e9d64a7ea9741269bf474fa671e3a7d6eacc38eb006cf4fe52e77" />
+              <option name="fileSize" value="1167" />
+              <option name="lastModified" value="1771250833177" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/domain/model/ProductComparison.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="12da2b8943275f169500f302dd215240b8457f340e19ebb388dee1e141a98adc" />
+              <option name="fileSize" value="510" />
+              <option name="lastModified" value="1771249330024" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/domain/port/ComparisonPort.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="bfc3c4eb5e8e316bda310d61eb95796ba9a7cfbfa1e0127c19542842a0bcaf24" />
+              <option name="fileSize" value="325" />
+              <option name="lastModified" value="1771249329783" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/domain/port/ProductPersistencePort.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="00fe9b0dc174478f1e8c0f491f6b0ca155af9bc591b6416c8f4af473fb90fc08" />
+              <option name="fileSize" value="367" />
+              <option name="lastModified" value="1771249329723" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/ProductComparisonController.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="3b20f715f2d394dfd48a72e348c5349ca7268d2c6a553950d94c321e7639bfe3" />
+              <option name="fileSize" value="2527" />
+              <option name="lastModified" value="1771338337742" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/dto/ProductComparisonResponse.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="e73369738c512810ea2900d3652db9bece55ca9a1abc4efa0ca38bc36c4d1ceb" />
+              <option name="fileSize" value="788" />
+              <option name="lastModified" value="1771250769293" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/handler/GlobalExceptionHandler.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="473d1afb5efd004a08b5ed853447fe5603ab3e8005bff16dac6af50fbbcffaa4" />
+              <option name="fileSize" value="7520" />
+              <option name="lastModified" value="1771339405035" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/interceptor/RateLimitingInterceptor.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="3e5896495f7f15be0eb60be0ffcd0da556eb3f3e091ff9984960ce9882dc0a37" />
+              <option name="fileSize" value="4241" />
+              <option name="lastModified" value="1771252640567" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/mapper/ProductComparisonMapper.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="952b2c6e3bccc69e49ade142f67e283cc26dc80f7e3eb903f100c93755d9924e" />
+              <option name="fileSize" value="2457" />
+              <option name="lastModified" value="1771250769301" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/response/ErrorResponse.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="40109332b569897da87b0cbf3d1ff345c27ddcc2083d912fa76d8c7ad65afe8c" />
+              <option name="fileSize" value="585" />
+              <option name="lastModified" value="1771339195724" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/response/ProductComparisonResponse.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="c51ff9fa8d80bd91d09637ffba7c52588e65e32a2a07c574cfc668e952963d3c" />
+              <option name="fileSize" value="1367" />
+              <option name="lastModified" value="1771337238974" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/adapter/http/response/ProductDTO.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="825560092644d61ec6329175946e209124039b1f6569058e9ec4b824b07cd764" />
+              <option name="fileSize" value="965" />
+              <option name="lastModified" value="1771338144947" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/config/ApplicationConfig.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="e53fbc2c1a71f218fbaee4f76cf1c448ffeec917a7cc945ddb42abbd7858cd29" />
+              <option name="fileSize" value="728" />
+              <option name="lastModified" value="1771249329843" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/config/DataLoaderConfig.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="bc783b71abb618661130072120a5c76c6c8f015d4b83776e962b2a3798703bf2" />
+              <option name="fileSize" value="5027" />
+              <option name="lastModified" value="1771249329563" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/config/ValidationExceptionHandler.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="0976415cc34238e15530e02306678f27861d5acf710c939e8b7b71819e2b9f66" />
+              <option name="fileSize" value="2511" />
+              <option name="lastModified" value="1771339405049" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/config/WebMvcConfig.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="cd1253653c7dea083ecb5f1718c952a953b0f2f0d900d67349c213dcb93ecb00" />
+              <option name="fileSize" value="1554" />
+              <option name="lastModified" value="1771252409714" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/persistence/ProductPersistenceAdapter.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="05a9703a3236b18d87bf338482261059157f0cdd8c71a09e3b8b936a6798553e" />
+              <option name="fileSize" value="1882" />
+              <option name="lastModified" value="1771251028510" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/kotlin/com/hackerrank/sample/infrastructure/service/ComparisonAdapter.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="307b000c42eb84b34de14924f74c36aefc341047542b1bc7761af2731f753b46" />
+              <option name="fileSize" value="596" />
+              <option name="lastModified" value="1771249329943" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/main/resources/application.yml">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="1b344e0576e5f47f94817d6d5f8cbcde40561ee445ec39b0da888de5e29fc8ae" />
+              <option name="fileSize" value="1485" />
+              <option name="lastModified" value="1771252409739" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/application/exception/BusinessExceptionTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="508ecc618f7ccfb0650404758f20c8f75cbe79c71c3e067ebc73932b2a265c3e" />
+              <option name="fileSize" value="87" />
+              <option name="lastModified" value="1771337513207" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/application/usecase/CompareProductsUseCaseTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="68b141a590d791dc90da1b738006ad28a8a2dbd93e3737682a95343d4690fc76" />
+              <option name="fileSize" value="3718" />
+              <option name="lastModified" value="1771250398733" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/ProductPersistenceAdapterTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="b2165227fc180700012f36dffb6909009b92631c9e6eabb68d2e5119d5d2b513" />
+              <option name="fileSize" value="3486" />
+              <option name="lastModified" value="1771285134874" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/ProductComparisonControllerUnitTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="1ded050eb8ed06ff73cab6160e3fd7287ada3abbc89e00ebe56ee9a4764ea9ec" />
+              <option name="fileSize" value="1626" />
+              <option name="lastModified" value="1771333995493" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/ProductComparisonResponseTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="2b6cd0e13dcf497cfe87edfde717dcf0095c2d0a82a81d5aa00dd88553902d2c" />
+              <option name="fileSize" value="101" />
+              <option name="lastModified" value="1771336948096" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/controller/ProductComparisonControllerTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="bf747a7401f0323641200a5da73a7a8fa887ad0d14522a2f833ef6e7b3f24ab8" />
+              <option name="fileSize" value="3081" />
+              <option name="lastModified" value="1771334181164" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/controller/ProductPersistenceAdapterTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="1e6f6c6d47ecc1b8d6b94108829f325962fa4d094f92dbfa9797b31a960df2ab" />
+              <option name="fileSize" value="112" />
+              <option name="lastModified" value="1771285099275" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/handler/GlobalExceptionHandlerTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="ab34d04cbb6bbf7b3f33a00bc9d93a4fe02ab815c8c9df9845978fa5b01e9a52" />
+              <option name="fileSize" value="2347" />
+              <option name="lastModified" value="1771333756285" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/interceptor/RateLimitingInterceptorTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="6397972514528f371d341a480227151ce4d2971789878d2ff24944e84b08c6f8" />
+              <option name="fileSize" value="2022" />
+              <option name="lastModified" value="1771334354082" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/mapper/ProductComparisonMapperTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="8e5d47c96eef66efb88bc8f76d6bdb36249a0d7b0defdcd27a39046a11c882a2" />
+              <option name="fileSize" value="1202" />
+              <option name="lastModified" value="1771333731572" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/mapper/ProductComparisonMapperZeroPriceTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="e877a05042c3e152a9d549832d030373c6d75dbd474015f7962dc749a43ce007" />
+              <option name="fileSize" value="1031" />
+              <option name="lastModified" value="1771334159042" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/response/ProductComparisonResponseTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="5268f3bf05d96d00ed68d51257ab135c57e37dafac1833635cc4491230ba9e9e" />
+              <option name="fileSize" value="71" />
+              <option name="lastModified" value="1771336978185" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/adapter/http/response/ProductDTOTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="9ee7faf2ed687ea03317bdd3521a6dea1525cb572a4d8711ae31582c37122e62" />
+              <option name="fileSize" value="95" />
+              <option name="lastModified" value="1771337381137" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/config/ApplicationConfigTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="f6938f7533119181ee55fd4dbf27391c08a317b4a4ab5dd0d34f7d2ac93dc6b6" />
+              <option name="fileSize" value="1258" />
+              <option name="lastModified" value="1771334159026" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/config/DataLoaderConfigTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="a59f059265bc2d4d97188d288fa138edb70711d1a3685936e31ee316404c6b96" />
+              <option name="fileSize" value="688" />
+              <option name="lastModified" value="1771334291212" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/config/WebMvcConfigTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="c9fab04aad1c41e6a6a49961fb1c4f1ecc4aa9c3ea145dcd7e79657436f6df64" />
+              <option name="fileSize" value="672" />
+              <option name="lastModified" value="1771334159032" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/kotlin/com/hackerrank/sample/infrastructure/service/ComparisonAdapterTest.kt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="b01758f783756be9659c1da1027c296c38ab00b90a2789d4d2b6e1c5ae0c1783" />
+              <option name="fileSize" value="952" />
+              <option name="lastModified" value="1771333731586" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/resources/testcases/description.txt">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="364a808659bb514b94264e4806e1afc419e03751c19a710dc24781de089d9e9c" />
+              <option name="fileSize" value="60" />
+              <option name="lastModified" value="1771248736414" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/resources/testcases/http00.json">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="abb396c5e5fdecfc8d2f70db1a2d1448bc5443eb5b45ca79285198a85c0ec32a" />
+              <option name="fileSize" value="1926" />
+              <option name="lastModified" value="1771248736414" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/src/test/resources/testcases/http01.json">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="01465126847f8a42a8aa36762042a6bd54fb53622ab7e2aa56c7164c0a50a000" />
+              <option name="fileSize" value="1993" />
+              <option name="lastModified" value="1771248736414" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/target/classes/application.yml">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="1b344e0576e5f47f94817d6d5f8cbcde40561ee445ec39b0da888de5e29fc8ae" />
+              <option name="fileSize" value="1485" />
+              <option name="lastModified" value="1771339200199" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/../05012f52-e353-4249-9e54-4eb5b2cb72e5-v2:C:/Users/bruno/Documents/meli desafio/05012f52-e353-4249-9e54-4eb5b2cb72e5-v2/test_api.ps1">
+          <value>
+            <ChecksumEntry>
+              <option name="checksum" value="9ff672d6b34303f0eecba6e52b71bbd4c0043a60b54b62774415b4bef44e2c65" />
+              <option name="fileSize" value="429" />
+              <option name="lastModified" value="1771338607636" />
+              <option name="projectPath" value="$PROJECT_DIR$" />
+            </ChecksumEntry>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
